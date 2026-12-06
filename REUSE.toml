@@ -1,0 +1,17 @@
+version = 1
+SPDX-PackageName = "argus-loop"
+SPDX-PackageSupplier = "Charlie Huang (黄振豪)"
+
+# Default: protocol, charter, lessons, templates — documentation licence.
+[[annotations]]
+path = ["**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Charlie Huang (黄振豪)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Watchdog / wake-up / reminder tools and their tests.
+[[annotations]]
+path = ["tools/**", ".gitignore", "REUSE.toml"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Charlie Huang (黄振豪)"
+SPDX-License-Identifier = "MIT"

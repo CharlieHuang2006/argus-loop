@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.log
+argus.seen
+.DS_Store
