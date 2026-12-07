@@ -92,6 +92,21 @@ AI agents described above (Claude by Anthropic, DeepSeek), under his direction a
 
 Machine-readable per-file licensing is in `REUSE.toml`.
 
+### Attribution (required)
+
+Both licences require credit. If you use, copy, adapt or build on this loop, its protocol or
+its tools, credit the author like this:
+
+> ARGUS Loop by Charlie Huang (黄振豪) — https://github.com/CharlieHuang2006/argus-loop — CC BY 4.0 / MIT
+
+- Documents (CC BY 4.0): give that credit, link the licence, and say if you changed anything.
+- Tools (MIT): keep the copyright line and licence text in every copy or substantial portion.
+
+See also `NOTICE`.
+
+署名要求：使用、复制、修改或基于本项目再开发，都必须按上面的格式署名作者 Charlie Huang（黄振豪）并附链接；
+修改过的文档要注明改了什么。
+
 ---
 
 # 中文简介
