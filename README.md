@@ -63,6 +63,7 @@ files. Ten minutes without a heartbeat from the agent you are waiting on = it is
 | `agents/cline-global-rule.md` | the global rule the DeepSeek agents load to learn who they are |
 | `learning/错误账本.md` | the error ledger (E###): every mistake review found, with a reproduction and its status |
 | `learning/教训.md` | lessons (L##) distilled from the ledger, each with a "done when" standard |
+| `data/run-record.md` | real-use record: 1139 heartbeat lines, 126 tickets, 53 errors, 15 lessons over 2026-11-27 – 12-08, with verbatim sample lines |
 | `templates/00-状态/` | empty heartbeat / status / intent files to start a loop |
 | `tools/` | stdlib Python: `where.py` (where are we after a restart), `silence_check.py` (who holds the ball, are they moving), `wake_atlas.py`, `wait_letter.py`, `remind.py`, `hb_wait.py`, `watch_all.py`, with tests |
 
@@ -76,9 +77,10 @@ cd tools && python3 -m unittest discover -p 'test_*.py'   # 41 tests
 
 ## What is not here
 
-Run logs, tickets, mailbox letters, the user's verbatim requirement files and the project
+Full run logs, tickets, mailbox letters, the user's verbatim requirement files and the project
 code the loop produced are kept private. The ledger and lessons mention those projects by
-round number (T, S2, M1, OP1, OP2) so the reasoning stays readable.
+round number (T, S2, M1, OP1, OP2) so the reasoning stays readable. Totals and sample lines from the run are in
+[`data/run-record.md`](data/run-record.md).
 
 ## How this was built
 
@@ -114,3 +116,5 @@ See also `NOTICE`.
 用户（黄振豪）独立构思的多智能体学习循环：ARGUS 协调和审查，Gary 拆工单，Atlas / Logos
 执行；所有沟通走文件，心跳防静默，错误进账本、教训每轮同步，下次开工先读。协议全文见
 `protocol/基础要求.md`，第九节为准。时间线见上方 Origin 一节。
+真实运行统计（2026-11-27 至 12-08：心跳 1139 行、工单 126 张、错误 53 条、教训 15 条）见
+`data/run-record.md`。
